@@ -7,3 +7,16 @@ Mentioned in Steven Johnson's "Future Perfect":
 * http://www.citysourced.com/about - like FixMyStreet it seems to be solely about communicating with local govt
 * http://transalt.org/campaigns/parkingreform/placardabuse/uncivilservants_shutdown - was specifically focussed on reporting minor abuses of power by public servants, so of course it's been squelched.
 * http://mashupaustralia.org/mashups/its-buggered-mate/ - sounds like it was another in the vein of FixMyStreet and CitySourced, but wins me over with its name, and sadly seems to be defunct.
+
+Others:
+
+* http://www.treesny.org/citizenpruner
+* http://sf0.org/
+* http://www.fixmytransport.com/ from http://mysociety.org - code at http://github.com/mysociety
+* http://www.civicplus.com/
+* http://ushahidi.com/
+* https://getsatisfaction.com/
+* http://www.portlandonline.com/bts/index.cfm?c=53613
+* https://bugzilla.mozilla.org/
+* http://stackoverflow.com
+* http://nextdoor.com
