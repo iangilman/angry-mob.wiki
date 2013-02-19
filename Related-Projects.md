@@ -1,0 +1,10 @@
+Mentioned in Steven Johnson's "Future Perfect":
+
+* http://www.nyc.gov/apps/311/ - pretty well known, though Johnson makes the point that it's also a distributed sensing system.
+* http://seeclickfix.com/how-it-works - sounds like it goes further into peer-to-peer coordination, though I don't think it goes as far into encouraging the peers to do the actual fixing and take ownership as the bug tracker idea could.
+* http://www.fixmystreet.com/ - seems to be purely focussed on transmitting problem reports to local government
+* http://www.coolhunting.com/tech/blockchalk.php - sounded like it was shaping up to be a nice intra-neighbourhood communication channel, but since the book came out it's been acquired by Klout and seems to have withered: http://blog.blockboard.org/
+* http://www.citysourced.com/about - like FixMyStreet it seems to be solely about communicating with local govt
+* http://transalt.org/campaigns/parkingreform/placardabuse/uncivilservants_shutdown - was specifically focussed on reporting minor abuses of power by public servants, so of course it's been squelched.
+
+http://mashupaustralia.org/mashups/its-buggered-mate/ - sounds like it was another in the vein of FixMyStreet and CitySourced, but wins me over with its name, and sadly seems to be defunct.
