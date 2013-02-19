@@ -6,5 +6,4 @@ Mentioned in Steven Johnson's "Future Perfect":
 * http://www.coolhunting.com/tech/blockchalk.php - sounded like it was shaping up to be a nice intra-neighbourhood communication channel, but since the book came out it's been acquired by Klout and seems to have withered: http://blog.blockboard.org/
 * http://www.citysourced.com/about - like FixMyStreet it seems to be solely about communicating with local govt
 * http://transalt.org/campaigns/parkingreform/placardabuse/uncivilservants_shutdown - was specifically focussed on reporting minor abuses of power by public servants, so of course it's been squelched.
-
-http://mashupaustralia.org/mashups/its-buggered-mate/ - sounds like it was another in the vein of FixMyStreet and CitySourced, but wins me over with its name, and sadly seems to be defunct.
+* http://mashupaustralia.org/mashups/its-buggered-mate/ - sounds like it was another in the vein of FixMyStreet and CitySourced, but wins me over with its name, and sadly seems to be defunct.
