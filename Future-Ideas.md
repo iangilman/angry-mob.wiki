@@ -4,3 +4,5 @@
   * Who is connected to the issue - who worked on it / is responsible for its environment?  who is directly affected by it?
   * What is the value / cost of fixing the issue in the various facets of society?  Estimates of financial, environmental, social cost.
   * What are natural alternatives or workarounds to needing the [fixed issue] in the first place?
+* Etsy meets mechanical turk -- a platform for people to post needs/wants in the physical world and others to offer to fulfill them in exchange for something (also maybe missed connections meets mechanical turk)
+* Testing out the idea of a public issue tracker by posting on MIT bulletin boards -- random "issue" or "wanted" signs to see if people bite on requests made by strangers on public boards...
