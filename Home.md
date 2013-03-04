@@ -2,12 +2,9 @@
 
 To provide infrastructure for decentralized issue reporting at the local scale, combined with support for decentralized action to address issues; a hub for a local community to be aware of, and together tackle, their shared problems and opportunities.
 
-## On this Wiki
-
-* [[Related Projects]]
-* [[Future Ideas]]
-
 ## Additional Commentary
+
+See [this post](http://blog.iangilman.com/2012/01/issue-tracking-for-real-world.html) for the basic premise, and [this comic](http://wondermark.com/894/) for the codename inspiration (though [we're still on the lookout](https://github.com/iangilman/angry-mob/issues/1) for a name to go live with).
 
 The core idea is actually pretty basic: To take the sort of distributed volunteer collaboration infrastructure that already powers many open source software projects, and apply it to "the real world", such as local communities. To some extent this is a design/engineering problem (because the existing tools are focused around software development and its quirks), and to some extent it's a social problem (helping folks who are already working at the local community level to see the value of these tools).
 
@@ -17,9 +14,7 @@ I use the word "decentralized" a lot here, and I'd like to make it clear what I 
 
 We'd like to see this as infrastructure to help us move past a culture where complaining and/or throwing money at the problem are perceived as the only possible courses of action. There are many people with skills, energy, and knowledge, who'd love to help make the world a better place if only it was clear where best to apply themselves.
 
-Over time, it probably eventually wants to interconnect with:
+## Also On This Wiki
 
-* canonical ways to link to specific locations, concepts, and actions
-* a mechanism for merging and splitting issues, and adding redirects from different names for the same issue
-* a method for crowdfunding.   cf.  http://crowdhoster.com/
-* an id/reputation system for contributors
+* [[Related Projects]]
+* [[Future Ideas]]
