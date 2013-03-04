@@ -1,3 +1,12 @@
+Over time, it probably eventually wants to interconnect with:
+
+* canonical ways to link to specific locations, concepts, and actions
+* a mechanism for merging and splitting issues, and adding redirects from different names for the same issue
+* a method for crowdfunding.   cf.  http://crowdhoster.com/
+* an id/reputation system for contributors
+
+More:
+
 * Inject ideas for random acts of kindness or madness 
 * Provide a facility for sharing barnraisings or flashmobs or other short-notice collaborations.  some of these might be inexpensive, fun, and common all over [feel like a {brawl, crawl, dance-off, pillow-fight, eating-contest}?  start one here...]
 * Systems for answering these questions:
