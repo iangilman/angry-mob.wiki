@@ -24,3 +24,4 @@ Others:
 * http://open311.org/
 * http://www.walkscore.com/ has a feature for posting problems; this user is using it extensively for that: http://www.walkscore.com/people/322609730362
 * http://taarifa.org/ (based on Ushahidi, but with more extensive workflow)
+* https://speakerdeck.com/ecohacksf/stacie-riddle (the accountability aspect)
