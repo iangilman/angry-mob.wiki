@@ -29,3 +29,7 @@ Others:
 Also see this news item about DIY highway engineering:
 
 * http://nextcity.org/daily/entry/in-the-traffic-of-cairos-diy-highway-exit-an-urbanist-movement-grows
+
+More writing on related topics:
+
+* http://radar.oreilly.com/2009/04/change-we-need-diy-civic-scale.html
