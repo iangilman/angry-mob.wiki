@@ -26,6 +26,7 @@ Others:
 * http://taarifa.org/ (based on Ushahidi, but with more extensive workflow)
 * https://speakerdeck.com/ecohacksf/stacie-riddle (the accountability aspect)
 * http://www.seattle.gov/customer-service-bureau/find-it-fix-it-mobile-app
+* http://www.publicstuff.com/
 
 Also see this news item about DIY highway engineering:
 
