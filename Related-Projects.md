@@ -29,9 +29,10 @@ Others:
 * http://www.publicstuff.com/
 * http://maybethismatters.org/
 
-Also see this news item about DIY highway engineering:
+Also see these news items about DIY highway engineering:
 
 * http://nextcity.org/daily/entry/in-the-traffic-of-cairos-diy-highway-exit-an-urbanist-movement-grows
+* http://magazine.good.is/articles/the-fake-freeway-sign-that-became-a-real-public-service (here's a video: https://www.youtube.com/watch?v=Clgl63CWOkM; thanks @aseemk!)
 
 More writing on related topics:
 
