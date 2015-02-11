@@ -28,6 +28,9 @@ Others:
 * http://www.seattle.gov/customer-service-bureau/find-it-fix-it-mobile-app
 * http://www.publicstuff.com/
 * http://maybethismatters.org/
+* http://youtu.be/MAlnMWlvw9g (Bettermeans)
+* https://www.loomio.org/
+* http://letsfix.net
 
 Also see these news items about DIY highway engineering:
 
