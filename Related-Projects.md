@@ -31,6 +31,7 @@ Others:
 * http://youtu.be/MAlnMWlvw9g (Bettermeans)
 * https://www.loomio.org/
 * http://letsfix.net
+* http://motorcitymuckraker.com/2015/10/09/more-than-10000-problems-fixed-through-improve-detroit-cell-phone-app/
 
 Also see these news items about DIY highway engineering:
 
